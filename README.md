@@ -26,15 +26,14 @@
 - 🥉 **2nd Runner-Up, Google Cloud Gen AI Exchange Hackathon 2025**: top **3** among **270K+ developers**
   - 📜 [Certificate](https://drive.google.com/file/d/1DReJeQcjDCe3ELN5gH6kc3hDcaXqCBEO/view)
 
-- 🏅 **Top 100 Teams, Google Startup Buildathon India 2026**: for [DevVerse](https://amishapaliwal.vercel.app/projects/devverse-ai-agent-developer-platform), a multi-agent AI platform for developers
-
+- 🏅 **Top 100 Teams, Google Startup Buildathon India 2026**: 
 - 🌍 **Selected Participant, Google Student AI Hackathon 2026, London**
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🎨 KalaSarthi: AI Marketplace Assistant
+###  KalaSarthi: AI Marketplace Assistant
 
 [🌐 Live demo](https://kalasarthi-ai.vercel.app/) • [💻 Code](https://github.com/AmishaaaPaliwal/KalaSarthi)
 
@@ -68,7 +67,7 @@ Seats **400 wedding guests in one click** while keeping every family promise. So
 
 ---
 
-### ✍️ Akshar: Handwritten Devanagari Recognition
+###  Akshar: Handwritten Devanagari Recognition
 
 [🌐 Live demo](https://devanagari-character-recognition.onrender.com/) • [💻 Code](https://github.com/AmishaaaPaliwal/devanagari-character-recognition)
 

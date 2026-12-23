@@ -99,12 +99,7 @@ Recognises handwritten Devanagari characters with **99.62% test accuracy**.
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AmishaaaPaliwal&show_icons=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmishaaaPaliwal&layout=compact&theme=tokyonight" alt="Top languages"/>
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AmishaaaPaliwal&theme=tokyonight" alt="GitHub streak"/>
